@@ -10,7 +10,7 @@ public static class InnerRoofDelivery {
  }
  public static readonly string[] Scenes={"Assets/InnerRoofStudy/MP1Visit.unity","Assets/EastDaylight/D2Craft.unity","Assets/LotusMiddleStudy/LotusDetail.unity","Assets/NorthHall/NT1Close.unity","Assets/GalleryCompletion/W1Frame.unity"};
  public static void Export(){
-  if(Path.GetFullPath(Application.dataPath).Replace('\\','/')!="E:/VT48_0480b771/Assets")throw new Exception("Unexpected workspace");
+  if(Path.GetFullPath(Application.dataPath).Replace('\\','/')!="D:/SOURCE/VanTu3D/Assets")throw new Exception("Unexpected workspace");
   if(!File.Exists(Root+"/export-before.json")||!File.Exists(Folder+"/settings.gradle"))throw new Exception("Missing existing export or manifest");
   if(new DriveInfo("E").AvailableFreeSpace<3L*1024*1024*1024||new DriveInfo("C").AvailableFreeSpace<2L*1024*1024*1024)throw new Exception("Insufficient incremental build reserve");
   var target=NamedBuildTarget.Android;
