@@ -1,0 +1,110 @@
+Vân Tự 3D — Third-party art
+
+YPM ANT.205210 — Yale Peabody Museum of Natural History
+Bronze tripod temple incense burner, Yuan or early Ming period, China.
+Source: https://sketchfab.com/3d-models/ypm-ant205210-2cb85c77d7d7424b8c995bd607137955
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes: mesh parts joined and welded, simplified into three levels of detail,
+scaled for the altar, and assigned a Unity material using the original color map.
+
+Vietnamese Bottle Vase (Yu-hu chun), 15th C CE — Minneapolis Institute of Art
+Source: https://sketchfab.com/3d-models/vietnamese-bottle-vase-yu-hu-chun-15th-c-ce-49dc9488d3cd465ebc92f6b2d1bc1dc7
+Public domain dedication: https://creativecommons.org/publicdomain/zero/1.0/
+
+Celadon Ewer and Cover, 13th–14th C CE (33200) — Minneapolis Institute of Art
+Source: https://sketchfab.com/3d-models/celadon-ewer-and-cover-13th-14th-c-ce-048c4728d8fd4f9b9bc97cfbaea48810
+Public domain dedication: https://creativecommons.org/publicdomain/zero/1.0/
+Changes: scaled and placed on the altar; meshes joined, reduced to three levels
+of detail and assigned individual Unity materials using the original color maps.
+
+Food Apple 01 — Oliver Harries / Poly Haven
+Source: https://polyhaven.com/a/food_apple_01
+Public domain dedication: https://creativecommons.org/publicdomain/zero/1.0/
+Changes: scaled and rotated into three fruit specimens with lower-detail
+meshes. The stoneware plate is an original Vân Tự 3D asset.
+
+Sinsu 1637 — National Museum of Korea
+Gilt-bronze Standing Avalokitesvara Bodhisattva from Samyang-dong, Seoul.
+Source: https://vcm.museum.go.kr/MUSEUM/contents/M0505000000.do?schM=view&searchId=search&relicId=1978
+Korea Open Government License (KOGL) Type 1.
+https://www.mcst.go.kr/site/s_open/kogl/koglType.jsp?pTab=02
+Changes: rescaled and reduced to three LODs. Gilded bronze material and stone support by Vân Tự 3D.
+
+Đỉnh hương trước tòa nhà trung tâm Chùa Vĩnh Nghiêm — nklong
+https://sketchfab.com/3d-models/lu-truoc-toa-nha-trung-tam-chua-vinh-nghiem-faa3671b7d1d4a68958c8cf33c3b21c3
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: removed scanned paving, rescaled, consolidated four colour maps and reduced geometry to three LODs.
+
+Food Pomegranate 01 and Food Lychee 01 — Oliver Harries / Poly Haven
+Sources: https://polyhaven.com/a/food_pomegranate_01
+https://polyhaven.com/a/food_lychee_01
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Original scans placed with uniform instance scale and rotation. FBX and Unity smoothness channel mappings for import.
+
+TUONG PHAT THICH CA MAU NI VANG — hi (kayden4967)
+Source: https://sketchfab.com/3d-models/tuong-phat-thich-ca-mau-ni-vang-185bd6b2ffe945c38a8b0f96da4a653e
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes in the selected Blender artwork: scaled to 7.40 m, adapted the depth of the lower pedestal, and assigned warm gold shading. The Unity scene ports that artwork as an FBX with its full triangle count.
+
+Chinese Tea Table and Chinese Stool — Kirill Sannikov / Poly Haven
+https://polyhaven.com/a/chinese_tea_table
+https://polyhaven.com/a/chinese_stool
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Original forms, UVs and surfaces imported from the 1K glTF releases. Instance transforms and Unity PBR channel encoding.
+
+Chinese Incense Burner-LowPory-Material test — chiwei
+Source: https://sketchfab.com/3d-models/chinese-incense-burner-lowpory-material-test-69dbb96caea84dcab6ac8fa83af78ff9
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: imported as FBX, packed source material channels for URP, uniform scene placement.
+
+Chinese Console Table — Kirill Sannikov / Poly Haven
+https://polyhaven.com/a/chinese_console_table
+CC0 1.0: https://polyhaven.com/license
+
+Chinese Commode — Kirill Sannikov / Poly Haven
+https://polyhaven.com/a/chinese_commode
+CC0 1.0: https://polyhaven.com/license
+
+Bodhidharma Boxwood Carving — sculpture by Liang Fengzhu; digitized and released by HUNNU Culture Heritage Digital Center
+https://sketchfab.com/3d-models/bodhidharma-boxwood-carving-bbbc241848e646fa9f02742d009897cf
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: FBX format, original texture channels mapped to URP, uniform display scale.
+
+KCDF Incense Burner — Korea Craft & Design Foundation
+https://sketchfab.com/3d-models/kcdf-incense-burner-8413e44a5b6143e28c9832ba0ffb71e7
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: FBX format, original texture channels mapped to URP, uniform display scale.
+
+Unhyun_ Candlestick_01 — National Heritage Administration (Korea Heritage Service)
+https://sketchfab.com/3d-models/unhyun--candlestick-01-a725920044c748af81abab735f8e8cf1
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: FBX format, original texture channels mapped to URP, uniform display scale.
+
+Ancestral Tablet — StanSong
+https://sketchfab.com/3d-models/ancestral-tablet-ba1c6941051b4610913009dca3a23afd
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: Added the Vietnamese collective dedication to the front; source mesh and texture retained, converted to FBX and URP.
+
+Ksitigarbha Bodhisattva - Statue — WhiteLotus (Truong Kieu Van)
+https://sketchfab.com/3d-models/ksitigarbha-bodhisattva-statue-86ac52263ea74a16ac2bf8900dcd8456
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: Selected the original statue, jewel and staff meshes; converted to FBX and URP and placed at uniform scale.
+
+Chrysanthemum — Korea Heritage Service [KHS]
+https://sketchfab.com/3d-models/chrysanthemum-dbd44831caae4625834665c86e63af25
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: Converted to FBX and URP, original UV, masked artwork displayed with its original alpha, uniformly scaled and combined with a Mia vase as separate meshes.
+
+Carved Wooden Plate — Jan Martens / Poly Haven
+https://polyhaven.com/a/carved_wooden_plate
+
+Bananas — Alexander Shulha / Poly Haven
+https://polyhaven.com/a/bananas
+CC0 1.0: https://polyhaven.com/license
+Original meshes (plate and bunch); FBX and URP channel mapping, uniform scale and placement.
+
+Unhyun_ White Porcelain Cup — National Heritage Administration (Korea Heritage Service)
+https://sketchfab.com/3d-models/unhyun--white-porcelain-cup-9aba1631cbcb493ea2c0f810deaeca9d
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adaptation: Original cup mesh, converted to FBX and URP and placed at uniform scale.

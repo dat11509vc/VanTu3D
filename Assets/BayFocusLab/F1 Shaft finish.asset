@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: F1 Shaft finish
+  m_Shader: {fileID: 4800000, guid: 433fbd498524d4a44ae04d78c78ff9c4, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _LOCAL_POST
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: d2db52736ae8cc74b8e42e53d599f0ef, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: 4d2cb38efea186b46a62c0aa42d15322, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RoughMap:
+        m_Texture: {fileID: 2800000, guid: ee8b3b3412b5a0241806967beafae2ae, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Transfer:
+        m_Texture: {fileID: 2800000, guid: 33aa7956ff538b744b805bc67050428b, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _FloorFill: 0
+    - _Gain: 0.92819315
+    - _Glow: 0
+    - _Metal: 0
+    - _PostFill: 1
+    - _Roughness: 1
+    - _SpecScale: 1
+    m_Colors:
+    - _Direction0: {r: -0.43531457, g: 0.30683458, b: -0.8463769, a: 0}
+    - _Direction1: {r: -0.16637933, g: 0.7531994, b: -0.63640285, a: 0}
+    - _Emitter0: {r: -3.4259965, g: 8.294838, b: 31.318878, a: 0}
+    - _Emitter1: {r: 3.5282845, g: 8.218956, b: 31.283173, a: 0}
+    - _Falloff0: {r: 0.002770083, g: 2.7777784, b: 18.920214, a: -17.779184}
+    - _Falloff1: {r: 0.002770083, g: 2.7777784, b: 7.0881877, a: -5.9446545}
+    - _Radiance0: {r: 88.42105, g: 81.347374, b: 71.62105, a: 88.42105}
+    - _Radiance1: {r: 28.421053, g: 26.715792, b: 23.589474, a: 28.421053}
+    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

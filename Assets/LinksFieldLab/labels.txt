@@ -1,0 +1,7 @@
+start|Đo 60 s|Record 60 s|记录 60 秒
+stop|Dừng|Stop|停止
+result|Kết quả|Results|结果
+copy|Sao chép|Copy|复制
+copied|Đã chép|Copied|已复制
+close|Đóng|Close|关闭
+retry|Lỗi · thử lại|Error · retry|失败 · 重试

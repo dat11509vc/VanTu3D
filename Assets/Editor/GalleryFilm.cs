@@ -1,0 +1,48 @@
+using System;
+using System.IO;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
+using VanTu.UX00R02B;
+[InitializeOnLoad] public static class GalleryFilm {
+    const string Key="west-gallery-ten-bay-film";static string Tag=>SessionState.GetString(Key,"");static IEnumerator task;static int frame;static double end;
+    static GalleryFilm(){EditorApplication.update+=Tick;}
+    static void Start(string tag,string scene){EditorSceneManager.OpenScene(scene);SessionState.SetString(Key,tag);EditorApplication.EnterPlaymode();}
+    
+    public static void Candidate()=>Start("v35",GalleryCompletionEditor.Main);
+
+    static void Done(int rc){SessionState.EraseString(Key);EditorApplication.Exit(rc);}
+    static void Tick(){if(Tag==""||!Application.isPlaying||frame==Time.frameCount)return;frame=Time.frameCount;
+        try{if(task==null){var app=UnityEngine.Object.FindAnyObjectByType<UXApp>();if(!app||!app.Ready)return;task=Go(app);end=EditorApplication.timeSinceStartup+140;}if(EditorApplication.timeSinceStartup>end)throw new Exception("timeout");if(!task.MoveNext())Done(0);}
+        catch(Exception ex){Debug.LogException(ex);Done(5);}}
+    static void Snap(Camera c,RenderTexture rt,Texture2D im,string path,bool png){
+        c.targetTexture=rt;var req=new UniversalRenderPipeline.SingleCameraRequest{destination=rt};RenderPipeline.SubmitRenderRequest(c,req);
+        var prev=RenderTexture.active;RenderTexture.active=rt;im.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0);im.Apply();RenderTexture.active=prev;File.WriteAllBytes(path,png?im.EncodeToPNG():im.EncodeToJPG(95));
+    }
+ static IEnumerator Go(UXApp app){
+  for(int i=0;i<18;i++)yield return null;var rp=QualitySettings.renderPipeline;app.enabled=false;QualitySettings.renderPipeline=rp;var actor=app.actor;var motor=app.Motor;var cam=app.view;
+  actor.enabled=false;actor.transform.SetPositionAndRotation(new(-48,.06f,103-148),Quaternion.identity);actor.enabled=true;Physics.SyncTransforms();motor.HardStop();for(int j=0;j<35;j++)motor.Tick(1f/60);
+  
+  app.OverrideViewport(450,800,new Rect(0,0,450,800));app.Follow.Yaw=0;app.Follow.Pitch=9;
+  cam.aspect=450f/800;var clearance=cam.GetComponent<SiteCameraClearance>();for(int i=0;i<150;i++){app.Follow.Tick(1f/60,true,false,Vector3.zero);clearance.Resolve(1f/60);}
+  var rt=new RenderTexture(450,800,24);rt.Create();var im=new Texture2D(450,800,TextureFormat.RGB24,false);string dir=Path.GetFullPath(Path.Combine(GalleryCompletionEditor.Root,"../../../.utmp/GalleryCompletion-film/"+Tag));Directory.CreateDirectory(dir);
+  var goals=new List<Vector2>{new(-48,120),new(-48,138),new(-48,158),new(-47.83f,162)};
+  var stream=UnityEngine.Object.FindAnyObjectByType<WestBayStream>();for(int wait=0;!stream.Bound&&wait<500;wait++)yield return null;if(!stream.Bound)throw new Exception("gallery stream");int leg=0,hold=0,frame=0;var rows=new List<string>{"frame,x,site_y,foot,boom,yaw,pitch,camera_x,camera_site_y,camera_h"};
+  while(hold<48&&frame<500){
+   for(int j=0;j<4;j++){
+    var p=actor.transform.position;if(leg<goals.Count){var d=goals[leg]-new Vector2(p.x,p.z+148);if(d.magnitude<.07f)leg++;else motor.SetIntent(d.normalized*.75f,0);}else motor.HardStop();
+    motor.Tick(1f/60);var at=actor.transform.position;float y=at.z+148;// Look briefly towards the court, then follow the paved turn to WJ1.
+    app.Follow.Yaw=25f*Mathf.Sin(Mathf.PI*Mathf.InverseLerp(119,136,y));
+    app.Follow.Pitch=7-8f*Mathf.Sin(Mathf.PI*Mathf.InverseLerp(139,156,y));app.Follow.Tick(1f/60,true,false,Vector3.zero);clearance.Resolve(1f/60);
+   }
+   if(leg>=goals.Count)hold++;
+   yield return null;Snap(cam,rt,im,Path.Combine(dir,frame.ToString("000")+".jpg"),false);var q=actor.transform.position;rows.Add(FormattableString.Invariant($"{frame},{q.x:F4},{q.z+148:F4},{q.y:F4},{clearance.ObservedLength:F4},{app.Follow.Yaw:F3},{app.Follow.Pitch:F3},{cam.transform.position.x:F4},{cam.transform.position.z+148:F4},{cam.transform.position.y:F4}"));frame++;
+  }
+  if(leg!=goals.Count||hold<48)throw new Exception("walk incomplete");cam.targetTexture=null;rt.Release();UnityEngine.Object.Destroy(im);File.WriteAllLines(Path.Combine(GalleryCompletionEditor.Root,"Reports/"+Tag+"-film.csv"),rows);
+ }
+}

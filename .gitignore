@@ -1,0 +1,40 @@
+# Unity generated state and output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]serSettings/
+/[Rr]elease/
+/MemoryCaptures/
+/Recordings/
+
+# Local production records and workspace tools
+/Docs
+/AGENTS.md
+/.utmp/
+/.codex-tmp/
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+
+# Credentials and local builds
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db

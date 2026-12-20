@@ -1,0 +1,422 @@
+[
+  {
+    "id": "Slot_00",
+    "name": "M00_001_01_Body_00_SKIN",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_01",
+    "name": "Nam · Vải áo lam",
+    "color": [
+      0.11721500009298325,
+      0.16350999474525452,
+      0.20783500373363495
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8799999952316284
+  },
+  {
+    "id": "Slot_02",
+    "name": "M00_001_01_Bottoms_01_CLOTH",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_03",
+    "name": "M00_001_01_Shoes_01_CLOTH",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_04",
+    "name": "M00_000_00_FaceBrow_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_05",
+    "name": "M00_000_00_FaceMouth_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_06",
+    "name": "M00_000_00_EyeIris_00_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_07",
+    "name": "M00_000_00_EyeHighlight_00_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_08",
+    "name": "M00_000_00_EyeWhite_00_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_09",
+    "name": "M00_000_00_Face_00_SKIN",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_10",
+    "name": "M00_000_00_FaceEyelash_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_11",
+    "name": "M00_000_00_FaceEyeline_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_12",
+    "name": "M00_000_00_EyeExtra_01_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_13",
+    "name": "F00_000_Hair_00_HAIR",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_14",
+    "name": "Nam · Viền cổ cùng tông",
+    "color": [
+      0.100804902613163,
+      0.14061859250068665,
+      0.17873810231685638
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8799999952316284
+  },
+  {
+    "id": "Slot_15",
+    "name": "Nam · Nẹp vải cùng tông",
+    "color": [
+      0.10549350082874298,
+      0.14715899527072906,
+      0.18705150485038757
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8799999952316284
+  },
+  {
+    "id": "Slot_16",
+    "name": "Nam · Khuy bọc vải",
+    "color": [
+      0.1080000028014183,
+      0.15199999511241913,
+      0.19099999964237213
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8600000143051147
+  },
+  {
+    "id": "Slot_17",
+    "name": "Nữ · Vải áo lam",
+    "color": [
+      0.1625249981880188,
+      0.20783500373363495,
+      0.23147499561309814
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8799999952316284
+  },
+  {
+    "id": "Slot_18",
+    "name": "F00_000_00_FaceMouth_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_19",
+    "name": "F00_000_00_EyeWhite_00_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_20",
+    "name": "F00_000_00_FaceEyeline_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_21",
+    "name": "F00_000_00_FaceEyelash_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_22",
+    "name": "F00_000_00_FaceBrow_00_FACE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_23",
+    "name": "F00_000_00_EyeIris_00_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_24",
+    "name": "F00_000_00_EyeHighlight_00_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_25",
+    "name": "F00_000_00_Face_00_SKIN",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_26",
+    "name": "F00_000_00_EyeExtra_01_EYE",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_27",
+    "name": "F00_000_Hair_00_HAIR_01",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_28",
+    "name": "F00_000_Hair_00_HAIR_02",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_29",
+    "name": "F00_002_02_Body_00_SKIN",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_30",
+    "name": "F00_002_01_Tops_01_CLOTH",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_31",
+    "name": "F00_002_01_Shoes_01_CLOTH",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "texture": true,
+    "cutout": true,
+    "roughness": 0.78
+  },
+  {
+    "id": "Slot_32",
+    "name": "Nữ · Viền cổ cùng tông",
+    "color": [
+      0.1397714912891388,
+      0.17873810231685638,
+      0.19906850159168243
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8799999952316284
+  },
+  {
+    "id": "Slot_33",
+    "name": "Nữ · Nẹp vải cùng tông",
+    "color": [
+      0.14627249538898468,
+      0.18705150485038757,
+      0.2083275020122528
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8799999952316284
+  },
+  {
+    "id": "Slot_34",
+    "name": "Nữ · Khuy bọc vải",
+    "color": [
+      0.14499999582767487,
+      0.19200000166893005,
+      0.21400000154972076
+    ],
+    "texture": false,
+    "cutout": false,
+    "roughness": 0.8600000143051147
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "locale": "zh-Hans",
+  "entries": [
+    {
+      "key": "project",
+      "value": "Vân Tự"
+    },
+    {
+      "key": "prototype",
+      "value": "UX-00 · 操作原型"
+    },
+    {
+      "key": "portrait_hint",
+      "value": "单手 · 先移动，再观察"
+    },
+    {
+      "key": "landscape_hint",
+      "value": "双手 · 移动与观察"
+    },
+    {
+      "key": "mode_move",
+      "value": "移动"
+    },
+    {
+      "key": "mode_look",
+      "value": "观察"
+    },
+    {
+      "key": "settings",
+      "value": "设置"
+    },
+    {
+      "key": "close",
+      "value": "完成"
+    },
+    {
+      "key": "interact",
+      "value": "测试钟"
+    },
+    {
+      "key": "approach",
+      "value": "请靠近测试钟"
+    },
+    {
+      "key": "completed",
+      "value": "已互动 {0} 次"
+    },
+    {
+      "key": "language",
+      "value": "语言"
+    },
+    {
+      "key": "control_layout",
+      "value": "操作布局"
+    },
+    {
+      "key": "left",
+      "value": "左"
+    },
+    {
+      "key": "right",
+      "value": "右"
+    },
+    {
+      "key": "orientation",
+      "value": "屏幕方向"
+    },
+    {
+      "key": "auto",
+      "value": "自动"
+    },
+    {
+      "key": "portrait",
+      "value": "竖屏"
+    },
+    {
+      "key": "landscape",
+      "value": "横屏"
+    },
+    {
+      "key": "movement_speed",
+      "value": "移动速度"
+    },
+    {
+      "key": "look_sensitivity",
+      "value": "滑动旋转灵敏度"
+    },
+    {
+      "key": "hide_hud",
+      "value": "隐藏界面"
+    },
+    {
+      "key": "show_hud",
+      "value": "显示界面"
+    },
+    {
+      "key": "language_vi",
+      "value": "Tiếng Việt"
+    },
+    {
+      "key": "language_en",
+      "value": "English"
+    },
+    {
+      "key": "language_zh",
+      "value": "简体中文"
+    },
+    {
+      "key": "portrait_help",
+      "value": "触摸下方空白区域移动。选择“观察”，再用同一根手指拖动。"
+    },
+    {
+      "key": "landscape_help",
+      "value": "在所选布局的移动区域控制移动，在另一侧滑动以环顾四周。"
+    },
+    {
+      "key": "settings_note",
+      "value": "更改立即生效并保存在本机。"
+    },
+    {
+      "key": "font_issue",
+      "value": "系统字体缺少字符，需要在设备上验证。"
+    },
+    {
+      "key": "sensitivity_value",
+      "value": "{0} · {1:0.0}×"
+    },
+    {
+      "key": "sensitivity",
+      "value": "移动与视角"
+    },
+    {
+      "key": "back",
+      "value": "返回"
+    },
+    {
+      "key": "saved_locally",
+      "value": "本机保存"
+    },
+    {
+      "key": "speed_value",
+      "value": "{0} · {1:0.0} 米/秒"
+    },
+    {
+      "key": "speed_only",
+      "value": "{0:0.0} m/s"
+    },
+    {
+      "key": "gain_only",
+      "value": "{0:0.00}×"
+    }
+  ]
+}
